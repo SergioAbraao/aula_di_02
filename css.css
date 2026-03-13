@@ -1,0 +1,17 @@
+bdy{
+    font-family: Arial, Helvetica, sans-serif; /*fonte da pagina toda*/
+    background-color: Silver; /*color de fundo da pagina*/
+    color: black; /*cor da fonte*/
+}
+header{
+   background-color: red;
+   color: whitesmoke;
+}
+footer{
+    background-color: dimgray;
+    color: white;
+    height: 100px; /*Altura do componente*/
+}
+a{
+    color: white;
+   padding: 5px; /*espaço entre as margens
